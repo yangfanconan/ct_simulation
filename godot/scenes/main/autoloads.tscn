@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://ct_sim_simple"]
+
+[ext_resource type="Script" path="res://scripts/core/global_state.gd" id="1_global"]
+[ext_resource type="Script" path="res://scripts/core/logger.gd" id="2_logger"]
+
+[node name="GlobalState" type="Node"]
+script = ExtResource("1_global")
+
+[node name="Logger" type="Node"]
+script = ExtResource("2_logger")

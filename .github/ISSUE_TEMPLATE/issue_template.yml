@@ -1,0 +1,87 @@
+---
+name: 🐛 Bug Report
+about: Create a report to help us improve
+title: '[BUG] '
+labels: bug
+assignees: ''
+---
+
+**Describe the bug**
+A clear and concise description of what the bug is.
+
+**To Reproduce**
+Steps to reproduce the behavior:
+1. Go to '...'
+2. Click on '....'
+3. Scroll down to '....'
+4. See error
+
+**Expected behavior**
+A clear and concise description of what you expected to happen.
+
+**Actual behavior**
+What actually happened?
+
+**Screenshots**
+If applicable, add screenshots to help explain your problem.
+
+**Environment:**
+- OS: [e.g. Windows 11, macOS 14.0, Ubuntu 22.04]
+- Godot version: [e.g. 4.2]
+- Python version: [e.g. 3.11]
+- GPU: [e.g. NVIDIA RTX 3080, Apple M1]
+
+**Additional context**
+Add any other context about the problem here.
+
+---
+
+---
+
+name: ✨ Feature Request
+about: Suggest an idea for this project
+title: '[FEATURE] '
+labels: enhancement
+assignees: ''
+---
+
+**Is your feature request related to a problem? Please describe.**
+A clear and concise description of what the problem is. Ex. I'm always frustrated when [...]
+
+**Describe the solution you'd like**
+A clear and concise description of what you want to happen.
+
+**Describe alternatives you've considered**
+A clear and concise description of any alternative solutions or features you've considered.
+
+**Use case**
+Why would this feature be useful? Who would use it?
+
+**Proposed implementation**
+If you have ideas about how to implement this, please share them.
+
+**Additional context**
+Add any other context, mockups, or screenshots about the feature request.
+
+---
+
+---
+
+name: 📖 Documentation
+about: Report an issue or suggest improvement in documentation
+title: '[DOCS] '
+labels: documentation
+assignees: ''
+---
+
+**What documentation is missing or unclear?**
+Describe what you were trying to do and what documentation would have helped.
+
+**Suggested improvement**
+Describe how the documentation could be improved.
+
+**Location**
+Where should this documentation be added? (e.g. README.md, docs/, code comments)
+
+**Additional context**
+Add any other context about the documentation request.

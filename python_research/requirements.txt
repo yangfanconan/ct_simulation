@@ -1,0 +1,65 @@
+# CT Scanning Simulation - Research Python Package
+# ==================================================
+# 科研级 CT 扫描模拟与算法验证 Python 包
+# 
+# 依赖安装:
+#   pip install -r requirements.txt
+#
+# 核心功能:
+#   - DICOM 解析与生成 (pydicom)
+#   - NIfTI 解析与生成 (nibabel)
+#   - CT 重建算法 (ASTRA Toolbox, scikit-image)
+#   - 深度学习识别 (PyTorch, MONAI)
+#   - 量化评估 (scikit-image, scipy)
+
+# requirements.txt
+
+# 核心科学计算
+numpy>=1.24.0
+scipy>=1.11.0
+scikit-image>=0.21.0
+
+# 医学图像格式
+pydicom>=2.4.0
+SimpleITK>=2.3.0
+nibabel>=5.0.0
+
+# CT 重建算法
+astra-toolbox>=2.1.0  # GPU 加速重建
+tomopy>=1.10.0  # 同步辐射 CT 重建
+
+# 深度学习
+torch>=2.0.0
+torchvision>=0.15.0
+monai>=1.2.0  # 医学图像深度学习框架
+
+# 模型格式转换
+onnx>=1.14.0
+onnxruntime>=1.16.0
+
+# Web API
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+
+# 数据可视化
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+
+# 统计分析
+pandas>=2.0.0
+statsmodels>=0.14.0
+
+# 实验管理
+mlflow>=2.5.0  # 实验追踪
+wandb>=0.15.0  # 可视化
+
+# 测试
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# 开发工具
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.0.0
+jupyter>=1.0.0  # 交互式分析

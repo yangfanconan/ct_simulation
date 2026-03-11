@@ -60,7 +60,6 @@ experiment_run_batch={
 ExperimentManager="*res://scripts/core/experiment_manager.gd"
 DICOMService="*res://scripts/core/dicom_service.gd"
 NIfTIService="*res://scripts/core/nifti_service.gd"
-PhantomLibrary="*res://scripts/core/phantom_library.gd"
 MetricsCalculator="*res://scripts/core/metrics_calculator.gd"
 
 [physics]

@@ -4,14 +4,8 @@ extends Node
 ##
 ## 兼容 FSL/SPM/AFNI 等科研工具
 ## 支持：NIfTI-1 (.nii), compressed (.nii.gz)
-##
-## NIfTI-1 头文件关键字段：
-## - dim[8]: 各维度大小
-## - datatype: 数据类型
-## - pixdim[8]: 体素尺寸
-## - sform/qform: 空间变换矩阵
 
-class_name NIfTIService
+class_name NIfTIServiceClass
 
 # NIfTI 数据类型
 const NIFTI_DATATYPES = {

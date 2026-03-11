@@ -507,9 +507,10 @@ func compare_experiments(experiment_ids: Array) -> Dictionary:
 			})
 	
 	comparison.metrics_comparison = all_metrics
-	
+
 	# 找出最佳结果
-	for metric_name, values in all_metrics.items():
+	for metric_name in all_metrics.keys():
+		var values = all_metrics[metric_name]
 		var best = values[0]
 		for v in values:
 			# 对于误差类指标（越小越好）

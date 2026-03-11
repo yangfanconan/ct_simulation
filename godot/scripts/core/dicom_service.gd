@@ -4,15 +4,8 @@ extends Node
 ##
 ## 遵循 DICOM 3.0 标准
 ## 支持：CT Image, RT Projection, SR (Structured Report)
-##
-## HU 值映射公式（符合 DICOM）：
-## HU = (pixel_value * RescaleSlope) + RescaleIntercept
-##
-## 复杂度分析：
-## - 读取：O(n) n 为像素数
-## - 写入：O(n)
 
-class_name DICOMService
+class_name DICOMServiceClass
 
 # DICOM 标签（简化版）
 const DICOM_TAGS = {
@@ -128,8 +121,8 @@ func create_standard_dicom_metadata(patient_info: Dictionary = {}) -> Dictionary
 		"PatientSex": patient_info.get("sex", ""),
 		
 		# Study
-		"StudyDate": Time.get_date_string_from_system(false, true),
-		"StudyTime": Time.get_time_string_from_system(false, true),
+		"StudyDate": Time.get_date_string_from_system(),
+		"StudyTime": Time.get_time_string_from_system(),
 		"StudyDescription": "CT SIMULATION",
 		"StudyInstanceUID": _generate_uid("STUDY"),
 		
